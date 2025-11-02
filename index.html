@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Document</title>
+</head>
+<body>
+    <div class="container">
+           <div id="signup">
+            <h1>Sign Up</h1>
+                <input type="text" id="name" placeholder="Name">
+                <input type="number" id="number" placeholder="Number">
+                <input type="email" id="email" placeholder="Email">
+                <input type="text" id="password" placeholder="Password">
+                <div class="signbtn">
+                <button onclick="signupfunc()">Submit</button>
+                </div>   
+            </div>
+            <div id="login">
+             <h1>login</h1>
+                <input type="email" id="emailget" placeholder="Email">
+                <input type="text" id="passwordget" placeholder="Password">
+                <div class="logbtn">
+                <button onclick="loginfunc()">Submit</button>
+                </div>    
+            </div>
+        <div id="todo">
+             <div class="taskinput">
+             <h1>To-Do List</h1> 
+             <input type="text" id="task" placeholder="Enter a task">
+            <button onclick="addtask()">Add Task</button>
+         </div>
+
+         <div id="tasks">
+
+        </div>
+        </div>
+
+        <button id="togglebtn" onclick="toogleform()">login</button>
+
+</body>
+<script src="app.js"></script>
+</html>

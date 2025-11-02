@@ -1,0 +1,120 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    display: flex;
+    justify-content: center;
+    margin-top: 200px;
+    background: #070b21;
+    background: radial-gradient(circle, rgba(7, 11, 33, 1) 0%, rgba(145, 2, 212, 1) 84%);
+    font-family: sans-serif;
+}
+.container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 600px;
+    width: 550px;
+    flex-direction: column;
+    border: 2px solid black;
+    background: rgba(65, 63, 63, 0.171);
+    border-radius: 12px;
+}
+li{
+    list-style: none;
+    font-size: 20px;
+}
+.taskinput > input{
+    padding: 12px;
+    width: 300px;
+    border: 2px solid rgba(85, 78, 78, 0.281);
+    border-radius: 5px;
+    font-size: 16px;
+}
+.taskinput > button{
+    padding: 12px 12px;
+    font-size: 16px;
+    border: none;
+    border: 2px solid black;
+    color: black;
+    border-radius: 5px;
+}
+.taskinput > h1{
+    text-align: center;
+    font-size: 40px;
+    margin-bottom: 20px;
+    color: white;
+}    
+.task-item{
+    padding: 12px;
+    color: white;
+    text-align: center;
+}
+.task-button{
+    padding: 12px 25px;
+    border-radius: 5px;
+    margin-right: 12px;
+}
+#login{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+#login> input {
+    padding: 12px;
+    width: 300px;
+    border: 2px solid rgba(85, 78, 78, 0.281);
+    border-radius: 5px;
+    font-size: 16px;
+    margin-left: 118px;
+    margin-bottom: 15px;
+}
+#login > div > button{
+    padding: 12px 12px;
+    font-size: 16px;
+    border: none;
+    border: 2px solid black;
+    color: black;
+    border-radius: 5px;
+    margin-left: 230px;
+}
+#login > h1{
+    text-align: center;
+    font-size: 40px;
+    margin-bottom: 20px;
+    color: white;
+} 
+#signup> input {
+    padding: 12px;
+    width: 300px;
+    border: 2px solid rgba(85, 78, 78, 0.281);
+    border-radius: 5px;
+    font-size: 16px;
+    margin-left: 118px;
+    margin-bottom: 15px;
+}
+#signup > div > button{
+    padding: 12px 12px;
+    font-size: 16px;
+    border: none;
+    border: 2px solid black;
+    color: black;
+    border-radius: 5px;
+    margin-left: 230px;
+}
+#signup > h1{
+    text-align: center;
+    font-size: 40px;
+    margin-bottom: 20px;
+    color: white;
+} 
+#togglebtn{
+    padding: 12px 25px;
+    border-radius: 5px;
+    margin-right: 12px;
+    position: absolute;
+    margin-top: 500px;
+}
